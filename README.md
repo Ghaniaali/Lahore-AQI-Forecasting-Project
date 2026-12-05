@@ -5,8 +5,8 @@ Artificial Intelligence – Group Project, The University of Lahore (Fall 2026)
 
 | Member | Roll No. | Main contribution |
 |---|---|---|
-| Ghania Ali | `<roll no>` | Data cleaning, feature engineering, EDA, analysis notebook, README |
-| `<partner name>` | `<roll no>` | Model training & tuning, evaluation, Streamlit demo |
+| Ghania Ali | 70149202 | Data cleaning, feature engineering, EDA, analysis notebook, README |
+| Syed Hassan Irtaza | 70145652 | Model training & tuning, evaluation, Streamlit demo |
 
 ---
 
@@ -26,7 +26,7 @@ Target classes (US EPA AQI bands, top bands merged so each class has enough days
 
 ## 2. Dataset
 - **File:** `data/raw/lahore_aqi_2019_to_2023.csv` – daily PM2.5 AQI + weather for Lahore, 1 Jun 2019 – 30 Nov 2023 (1,644 days).
-- **Source:** Kaggle – `<paste the Kaggle dataset URL here>` (accessed 5 Dec 2026). Original data source as stated on the Kaggle page: `<fill in>`.
+- **Source:** Kaggle – `https://www.kaggle.com/datasets/shabbirchinioti/lahore-air-quality-index?resource=download` (accessed 5 Dec 2026). 
 - `lahore_other_2019_to_2023.csv` (yearly population and vehicles) is included from the same download but **not used** as a feature (only 5 rows).
 
 Data issues we found and handled (`src/prepare_data.py`):
@@ -68,7 +68,7 @@ pip install -r requirements.txt
 python run_all.py          # clean -> EDA -> train -> evaluate (about 1-2 minutes)
 streamlit run app.py       # opens the demo in your browser
 ```
-**Notebook:** `notebooks/lahore_aqi_analysis.ipynb` walks through every step with explanations and all outputs (open it in Jupyter, VS Code or directly on GitHub).
+**Notebook:** `notebooks/lahore_aqi_analysis.ipynb` walks through every step with explanations and all outputs (open it in Jupyter, VS Code, or directly on GitHub).
 
 Or run the steps one by one:
 ```bash
@@ -104,14 +104,14 @@ lahore-aqi-forecast/
 ## 7. Limitations
 - One monitoring station represents the whole city; the dataset ends in Nov 2023.
 - 13% of AQI days are missing, mostly in 2021–2022.
-- No wind direction, rainfall or crop-burning (fire) data in the dataset.
+- No wind direction, rainfall, or crop-burning (fire) data in the dataset.
 - Predicts one day ahead only. The model is advisory and must not replace official alerts.
 
 ## 8. AI-use disclosure
 As allowed by the course policy, an AI assistant (Claude, by Anthropic) was used to help write and debug parts of the code.
 All code has been reviewed, run and is understood by both group members. The report was written by the group without AI tools.
 
-## 9. References / libraries
-- Dataset: Kaggle (link above)
+## 9. References/libraries
+- Dataset: Kaggle https://www.kaggle.com/datasets/shabbirchinioti/lahore-air-quality-index?resource=download
 - US EPA, *AQI Basics* – AQI category definitions (airnow.gov)
 - scikit-learn (Pedregosa et al., 2011), pandas, NumPy, Matplotlib, seaborn, joblib, Streamlit, Jupyter

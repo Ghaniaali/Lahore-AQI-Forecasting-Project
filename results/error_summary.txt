@@ -1,0 +1,19 @@
+Model: Random Forest
+Test days: 294, wrong: 120 (40.8%)
+Off by exactly 1 class (neighbouring category): 116
+Off by 2+ classes (serious): 4
+Under-predictions (said cleaner than reality): 71
+Over-predictions (said dirtier than reality): 49
+
+Error rate per month (month: wrong / total):
+   1: 9 / 31  (29%)
+   2: 7 / 16  (44%)
+   3: 11 / 20  (55%)
+   4: 13 / 30  (43%)
+   5: 19 / 31  (61%)
+   6: 13 / 30  (43%)
+   7: 6 / 15  (40%)
+   8: 13 / 31  (42%)
+   9: 15 / 30  (50%)
+  10: 12 / 31  (39%)
+  11: 2 / 29  (7%)

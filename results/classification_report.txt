@@ -1,0 +1,12 @@
+Model: Random Forest
+
+                                   precision    recall  f1-score   support
+
+            Good/Moderate (0-100)      0.338     0.537     0.415        41
+Unhealthy for Sensitive (101-150)      0.656     0.516     0.578       122
+              Unhealthy (151-200)      0.516     0.532     0.524        62
+  Very Unhealthy/Hazardous (201+)      0.812     0.812     0.812        69
+
+                         accuracy                          0.592       294
+                        macro avg      0.580     0.599     0.582       294
+                     weighted avg      0.619     0.592     0.599       294

@@ -1,0 +1,6 @@
+Date range: 2019-06-01 to 2023-11-30 (1644 days)
+AQI missing in raw data: 221 days (13.4%)
+AQI days filled by interpolation (gaps <= 3 days): 27
+AQI days still missing (long gaps, left empty): 194
+Longest AQI gap: 47 days
+Sensor-error values set to NaN per column: max_temp_f=1, min_temp_f=53, max_dew_point_f=2, max_wind_speed_mph=17, max_pressure_in=1, avg_pressure_in=7, min_pressure_in=127

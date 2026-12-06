@@ -61,8 +61,8 @@ All numbers are saved in `results/`, all figures in `figures/`.
 Requires Python 3.10+.
 
 ```bash
-git clone https://github.com/<username>/lahore-aqi-forecast.git
-cd lahore-aqi-forecast
+git clone https://github.com/Ghaniaali/Lahore-AQI-Forecasting-Project.git
+cd Lahore-AQI-Forecasting-Project
 pip install -r requirements.txt
 
 python run_all.py          # clean -> EDA -> train -> evaluate (about 1-2 minutes)
@@ -80,7 +80,7 @@ python src/evaluate.py       # evaluation      -> results/*.txt, figures/fig7-10
 
 ## 6. Project structure
 ```
-lahore-aqi-forecast/
+Lahore-AQI-Forecasting-Project/
 ├── app.py                  Streamlit demo
 ├── run_all.py              runs the whole pipeline
 ├── requirements.txt
